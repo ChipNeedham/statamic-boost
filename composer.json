@@ -1,0 +1,64 @@
+{
+    "name": "chipneedham/statamic-boost",
+    "description": "MCP server for searching Statamic documentation locally with Claude Code.",
+    "keywords": [
+        "dev",
+        "statamic",
+        "mcp",
+        "ai"
+    ],
+    "homepage": "https://github.com/ChipNeedham/statamic-boost",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Chip Needham",
+            "homepage": "https://github.com/ChipNeedham"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/ChipNeedham/statamic-boost/issues",
+        "source": "https://github.com/ChipNeedham/statamic-boost"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^11.0|^12.0",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
+        "laravel/mcp": "^0.5.1",
+        "symfony/yaml": "^7.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^9.0|^10.0",
+        "pestphp/pest": "^2.36|^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "StatamicBoost\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "StatamicBoost\\StatamicBoostServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "lint": "pint",
+        "test": "pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
